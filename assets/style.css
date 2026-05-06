@@ -352,6 +352,13 @@ section   { padding: 6rem 0; }
   display: flex; flex-direction: column;
   align-items: center; justify-content: center;
   color: #b0bac7; font-size: 0.72rem; text-align: center; gap: 0.3rem;
+  overflow: hidden;
+}
+.pi-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 .pi-role {
   font-size: var(--fs-micro); font-weight: 500;
